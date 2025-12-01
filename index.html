@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number Guessing Game</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #fff;
+    }
+
+    .game-container {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      width: 350px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    input[type="number"] {
+      padding: 12px;
+      width: 100%;
+      border: none;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      font-size: 1rem;
+      outline: none;
+    }
+
+    button {
+      background: #ff6b6b;
+      color: #fff;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 10px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background: #ff4757;
+      transform: scale(1.05);
+    }
+
+    .result-box {
+      margin-top: 20px;
+      font-size: 1.1rem;
+      font-weight: 500;
+      min-height: 30px;
+    }
+
+    .guesses-left {
+      margin-top: 15px;
+      font-size: 1rem;
+      font-weight: bold;
+      color: #ffd369;
+    }
+
+    /* Restart Button Styling */
+    #restart {
+      margin-top: 20px;
+      background: #4ecdc4; /* stand-out color */
+      color: #fff;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 10px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s ease;
+      width: 100%;
+    }
+
+    #restart:hover {
+      background: #38b2a6;
+      transform: scale(1.05);
+    }
+
+  </style>
+</head>
+<body>
+  <div class="game-container">
+    <h1>Number Guessing Game</h1>
+    <p>Guess the number between 1 and 100</p>
+    <input type="number" placeholder="Enter your guess" min="1" max="100" id="num">
+    <button id="guess">Check Guess</button>
+
+    <div class="result-box">Result will appear here</div>
+    <div class="guesses-left">Guesses Left: 10</div>
+
+    <button id="restart">Restart</button>
+  </div>
+
+  <script src="sctipt.js"></script>
+</body>
+</html>
